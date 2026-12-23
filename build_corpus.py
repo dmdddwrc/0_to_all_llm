@@ -26,6 +26,7 @@ enable_steampp_ca
 
 
 
+
 def iter_blocks(node):
     """递归产出每首诗词的正文行列表，只读取 paragraphs 与 content 字段。"""
     if isinstance(node, list):
